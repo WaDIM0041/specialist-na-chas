@@ -6,6 +6,7 @@ import Portfolio from "./components/Portfolio";
 import About from "./components/About";
 import ContactForm from "./components/ContactForm";
 import Footer from "./components/Footer";
+import DarkApiOffer from "./components/DarkApiOffer";
 
 export default function App() {
   return (
@@ -31,6 +32,7 @@ export default function App() {
         <Portfolio />
         <About />
         <ContactForm />
+        <DarkApiOffer />
       </main>
       <Footer />
     </MotionProvider>
